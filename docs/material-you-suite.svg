@@ -1,26 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="214" viewBox="0 0 1040 214" role="img" aria-labelledby="title description">
-  <title id="title">Material You on Linux — NixOS snapshot</title>
-  <desc id="description">A family banner with rounded surfaces and an accent color for this project's role.</desc>
-  <defs>
-    <clipPath id="frame"><rect width="1040" height="214" rx="36"/></clipPath>
-    <pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.25" fill="#b6d6ff" opacity=".28"/></pattern>
-  </defs>
-  <g clip-path="url(#frame)">
-    <rect width="1040" height="214" fill="#171c19"/>
-    <rect x="634" width="406" height="214" fill="#222b25"/>
-    <rect x="634" width="406" height="214" fill="url(#grid)"/>
-    <rect x="39" y="33" width="16" height="16" rx="6" fill="#b6d6ff"/>
-    <text x="66" y="47" fill="#b6d6ff" font-family="system-ui,sans-serif" font-weight="700" font-size="16" letter-spacing="3.1">KOSTR2007  /  LINUX DESKTOP</text>
-    <text x="37" y="119" fill="#f3f6f1" font-family="system-ui,sans-serif" font-weight="750" font-size="55" letter-spacing="-2.5">Material You</text>
-    <rect x="39" y="145" width="199" height="41" rx="20.5" fill="#b6d6ff"/>
-    <text x="61" y="171" fill="#162019" font-family="system-ui,sans-serif" font-weight="700" font-size="18">NixOS snapshot</text>
-    <g transform="translate(837 106) rotate(-9)">
-      <rect x="-134" y="-35" width="270" height="70" rx="35" fill="#b6d6ff" opacity=".27"/>
-      <rect x="-98" y="-61" width="195" height="122" rx="61" fill="none" stroke="#b6d6ff" stroke-opacity=".62" stroke-width="1.5"/>
-      <rect x="-57" y="-47" width="114" height="94" rx="47" fill="#b6d6ff"/>
-      <path d="M0-29Q3-3 29 0 3 3 0 29-3 3-29 0-3-3 0-29Z" fill="#26362b"/>
-    </g>
-    <circle cx="968" cy="63" r="6" fill="#b6d6ff"/><circle cx="732" cy="164" r="4" fill="#b6d6ff" opacity=".67"/>
-    <rect x=".5" y=".5" width="1039" height="213" rx="35.5" fill="none" stroke="#b6d6ff" stroke-opacity=".24"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 316" width="1200" height="316" role="img" aria-labelledby="name">
+<title id="name">nix-config · NixOS</title>
+<defs><clipPath id="frame"><rect x="0" y="0" width="1200" height="316" rx="55" fill="white"/></clipPath><linearGradient id="base" x2="100%" y2="100%"><stop offset="0" stop-color="#d0e7ff" stop-opacity="1"/><stop offset="1" stop-color="#b1cafb" stop-opacity="1"/></linearGradient></defs>
+<style>@media (prefers-reduced-motion:no-preference){.snow{transform-origin:0px 0px;animation:snow 7s cubic-bezier(.36,0,.2,1) 0s infinite}@keyframes snow{0%,100%{transform:none}50%{transform:rotate(24deg)}}
+}</style>
+<g clip-path="url(#frame)"><rect x="0" y="0" width="1200" height="316" rx="0" fill="url(#base)"/>
+<g transform="translate(974 158) scale(1.39)"><circle cx="32" cy="3" r="155" fill="#8fbaf2"/><circle cx="0" cy="0" r="94" fill="#1d4783"/>
+<g class="snow">
+<g transform="translate(0 0) scale(0.22029)"><desc>NixOS Logo by Simon Frankau, Tim Cuthbertson and Daniel Baker. https://github.com/NixOS/branding · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · Recolored and scaled for this project.</desc>
+<g transform="translate(-384 -384)"><polygon fill="#fff9ed" points="197.125000,458.694691 235.458333,392.299410 403.166667,682.778764 326.500000,682.778764 288.166667,616.383483 249.833333,682.778764 211.500000,682.778764 192.333333,649.581124 249.833333,549.988202"/>
+<polygon fill="#8bd5ff" points="225.875000,259.508848 302.541667,259.508848 134.833333,549.988202 96.500000,483.592921 134.833333,417.197640 58.166667,417.197640 39.000000,384.000000 58.166667,350.802360 173.166667,350.802360"/>
+<polygon fill="#fff9ed" points="412.750000,184.814157 451.083333,251.209438 115.666667,251.209438 154.000000,184.814157 230.666667,184.814157 192.333333,118.418876 211.500000,85.221236 249.833333,85.221236 307.333333,184.814157"/>
+<polygon fill="#8bd5ff" points="570.875000,309.305309 532.541667,375.700590 364.833333,85.221236 441.500000,85.221236 479.833333,151.616517 518.166667,85.221236 556.500000,85.221236 575.666667,118.418876 518.166667,218.011798"/>
+<polygon fill="#fff9ed" points="542.125000,508.491152 465.458333,508.491152 633.166667,218.011798 671.500000,284.407079 633.166667,350.802360 709.833333,350.802360 729.000000,384.000000 709.833333,417.197640 594.833333,417.197640"/>
+<polygon fill="#8bd5ff" points="355.250000,583.185843 316.916667,516.790562 652.333333,516.790562 614.000000,583.185843 537.333333,583.185843 575.666667,649.581124 556.500000,682.778764 518.166667,682.778764 460.666667,583.185843"/></g></g></g>
+<g transform="translate(-92 -60) scale(0.45)">
+<path d="M0-40C5-11 11-5 40 0C11 5 5 11 0 40C-5 11-11 5-40 0C-11-5-5-11 0-40Z" fill="#265797"/></g>
+<g transform="translate(90 66) scale(0.5)">
+<path d="M0-40C5-11 11-5 40 0C11 5 5 11 0 40C-5 11-11 5-40 0C-11-5-5-11 0-40Z" fill="#fff9ed"/></g></g>
+<g transform="translate(76 77)">
+<g transform="translate(0 0)"><circle cx="0" cy="0" r="14.48" fill="#264888"/><circle cx="0" cy="14.48" r="6.52" fill="#264888"/><circle cx="10.24" cy="10.24" r="6.52" fill="#264888"/><circle cx="14.48" cy="0" r="6.52" fill="#264888"/><circle cx="10.24" cy="-10.24" r="6.52" fill="#264888"/><circle cx="0" cy="-14.48" r="6.52" fill="#264888"/><circle cx="-10.24" cy="-10.24" r="6.52" fill="#264888"/><circle cx="-14.48" cy="0" r="6.52" fill="#264888"/><circle cx="-10.24" cy="10.24" r="6.52" fill="#264888"/></g><rect x="-6" y="-6" width="12" height="12" rx="3" fill="#d0e7ff" transform="rotate(45)"/></g>
+<g fill="#264888" stroke="#264888" stroke-width="10" stroke-linejoin="round" transform="translate(115 91) scale(0.039 0.039)">
+<path transform="translate(0)" d="M70 0V-720H192L526 -212V-720H648V0H526L192 -508V0Z"/>
+<path transform="translate(693)" d="M80 -622V-732H200V-622ZM80 0V-540H200V0Z"/>
+<path transform="translate(948)" d="M10 0 208 -273 14 -540H156L278 -368L397 -540H539L346 -273L544 0H402L278 -178L152 0Z"/>
+<path transform="translate(1477)" d="M374 15Q266 15 190 -32Q112 -80 71 -164Q30 -248 30 -360Q30 -472 71 -556Q112 -640 190 -688Q266 -735 374 -735Q482 -735 560 -688Q637 -640 678 -556Q720 -472 720 -360Q720 -248 678 -164Q637 -80 560 -32Q482 15 374 15ZM374 -98Q447 -98 495 -130Q544 -163 568 -222Q592 -281 592 -360Q592 -439 568 -497Q544 -556 495 -588Q447 -620 374 -622Q302 -622 254 -590Q206 -557 182 -498Q158 -439 158 -360Q158 -281 182 -223Q206 -164 254 -132Q302 -100 374 -98Z"/>
+<path transform="translate(2202)" d="M336 15Q258 15 194 -12Q131 -40 90 -91Q50 -142 38 -213L164 -232Q180 -168 229 -133Q279 -98 344 -98Q382 -98 416 -110Q450 -122 472 -145Q493 -168 493 -202Q493 -216 488 -229Q483 -242 473 -252Q464 -262 448 -270Q433 -278 413 -284L227 -340Q203 -346 175 -358Q148 -370 123 -391Q98 -412 82 -444Q66 -476 66 -524Q66 -593 102 -640Q137 -688 197 -711Q256 -734 330 -734Q404 -734 462 -709Q520 -684 558 -637Q598 -590 614 -524L484 -501Q476 -539 453 -566Q430 -592 398 -606Q365 -620 328 -622Q292 -622 261 -611Q230 -600 212 -578Q193 -558 193 -530Q193 -503 209 -486Q225 -470 249 -460Q272 -450 297 -444L426 -408Q452 -400 486 -388Q518 -376 549 -355Q580 -334 599 -298Q619 -264 619 -210Q619 -154 596 -111Q572 -69 533 -41Q494 -13 443 1Q392 15 336 15Z"/></g>
+<g fill="#102e53" stroke="#102e53" stroke-width="26" stroke-linejoin="round" transform="translate(50 241) scale(0.131 0.131)">
+<path transform="translate(0)" d="M66 0V-504H185L195 -422Q218 -464 260 -490Q303 -516 362 -516Q425 -516 468 -490Q511 -464 534 -414Q556 -364 556 -291V0H422V-278Q422 -338 396 -370Q371 -402 318 -402Q284 -402 258 -386Q231 -370 216 -340Q201 -311 201 -269V0Z"/>
+<path transform="translate(575)" d="M69 0V-504H204V0ZM137 -573Q101 -573 78 -594Q54 -616 54 -649Q54 -682 78 -704Q101 -725 137 -725Q174 -725 198 -704Q221 -682 221 -649Q221 -616 198 -594Q174 -573 137 -573Z"/>
+<path transform="translate(807)" d="M19 0 200 -252 19 -504H165L286 -331L407 -504H552L371 -252L552 0H407L286 -174L165 0Z"/>
+<path transform="translate(1336)" d="M77 -238V-351H499V-238Z"/>
+<path transform="translate(1870)" d="M310 12Q234 12 175 -22Q116 -56 83 -115Q50 -174 50 -250Q50 -328 83 -388Q116 -447 175 -482Q234 -516 310 -516Q407 -516 473 -465Q539 -414 557 -325H414Q405 -360 376 -380Q348 -400 309 -400Q274 -400 246 -382Q219 -365 204 -332Q188 -298 188 -252Q188 -217 197 -190Q206 -162 222 -142Q238 -123 260 -113Q283 -103 309 -103Q335 -103 356 -112Q378 -121 393 -138Q408 -154 414 -178H557Q539 -91 472 -40Q406 12 310 12Z"/>
+<path transform="translate(2435)" d="M304 12Q232 12 174 -22Q117 -55 84 -114Q50 -174 50 -251Q50 -330 84 -390Q117 -449 175 -482Q233 -516 305 -516Q378 -516 436 -482Q493 -449 526 -390Q560 -330 560 -252Q560 -174 526 -114Q493 -55 435 -22Q377 12 304 12ZM304 -105Q338 -105 364 -121Q391 -137 406 -170Q422 -203 422 -252Q422 -301 406 -334Q391 -366 364 -382Q338 -399 305 -399Q273 -399 246 -382Q219 -366 204 -334Q188 -301 188 -252Q188 -203 204 -170Q219 -137 246 -121Q272 -105 304 -105Z"/>
+<path transform="translate(3003)" d="M66 0V-504H185L195 -422Q218 -464 260 -490Q303 -516 362 -516Q425 -516 468 -490Q511 -464 534 -414Q556 -364 556 -291V0H422V-278Q422 -338 396 -370Q371 -402 318 -402Q284 -402 258 -386Q231 -370 216 -340Q201 -311 201 -269V0Z"/>
+<path transform="translate(3578)" d="M89 0V-549Q89 -612 110 -649Q131 -686 170 -703Q210 -720 263 -720H325V-605H283Q251 -605 238 -592Q224 -580 224 -549V0ZM20 -391V-504H333V-391Z"/>
+<path transform="translate(3907)" d="M69 0V-504H204V0ZM137 -573Q101 -573 78 -594Q54 -616 54 -649Q54 -682 78 -704Q101 -725 137 -725Q174 -725 198 -704Q221 -682 221 -649Q221 -616 198 -594Q174 -573 137 -573Z"/>
+<path transform="translate(4139)" d="M283 232Q211 232 157 214Q103 197 74 162Q44 126 44 74Q44 39 62 8Q80 -23 114 -48Q149 -74 201 -92L252 -26Q206 -11 186 12Q165 34 165 60Q165 83 180 99Q196 115 222 122Q249 130 282 130Q314 130 338 122Q361 114 374 98Q388 83 388 62Q388 35 369 18Q350 1 293 -3Q242 -7 202 -14Q163 -22 133 -32Q103 -43 82 -56Q62 -69 49 -82V-105L156 -220L253 -189L127 -65L165 -131Q176 -125 186 -120Q197 -114 213 -110Q229 -105 255 -101Q281 -97 321 -94Q387 -88 430 -69Q472 -50 492 -18Q512 13 512 59Q512 104 488 144Q463 183 412 208Q361 232 283 232ZM283 -149Q220 -149 174 -174Q129 -198 104 -240Q80 -281 80 -332Q80 -383 104 -424Q129 -466 174 -491Q220 -516 283 -516Q347 -516 392 -491Q438 -466 462 -424Q486 -383 486 -332Q486 -281 462 -240Q438 -198 392 -174Q347 -149 283 -149ZM283 -252Q322 -252 346 -272Q370 -292 370 -331Q370 -370 346 -390Q322 -411 283 -411Q245 -411 220 -390Q196 -370 196 -331Q196 -292 220 -272Q245 -252 283 -252ZM367 -408 345 -504H552V-424Z"/></g>
+<g transform="translate(709 78) scale(0.45)">
+<path d="M0-40C5-11 11-5 40 0C11 5 5 11 0 40C-5 11-11 5-40 0C-11-5-5-11 0-40Z" fill="#264888"/></g>
+<g transform="translate(743 102) scale(0.2)">
+<path d="M0-40C5-11 11-5 40 0C11 5 5 11 0 40C-5 11-11 5-40 0C-11-5-5-11 0-40Z" fill="#102e53"/></g></g>
 </svg>

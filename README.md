@@ -1,12 +1,22 @@
-![Material You / Снимок конфигурации](docs/material-you-suite.svg)
+<p align="center">
+  <a name="nix-config"></a><img src="docs/material-you-suite.svg" width="100%" alt="nix-config">
+</p>
 
-# nix-config
+<p align="center">
+  Снимок конфигурации NixOS без flakes. Он хранит настройки одной машины. Современные проекты Material You подключаются отдельно.
+</p>
 
-> **Снимок конфигурации** · Конфигурация NixOS без flake; отдельна от современной Material You-связки.
+<p align="center">
+  <a href="#перед-использованием"><img src="docs/readme/info.svg" width="202" alt="Перед переносом"></a>
+  <a href="#что-здесь"><img src="docs/readme/code.svg" width="111" alt="Файлы"></a>
+  <a href="docs/PROJECT-MAP.md"><img src="docs/readme/book.svg" width="108" alt="Карта"></a>
+</p>
 
-[Что здесь](#что-здесь) · [Перед использованием](#перед-использованием) · [Экосистема Material You](#экосистема-material-you) · [Карта проекта](docs/PROJECT-MAP.md)
+<p align="center">
+  <sub><a href="#экосистема-material-you">Экосистема Material You</a></sub>
+</p>
 
-Конфигурация NixOS в формате `configuration.nix`, без `flake.nix`. Это отдельный снимок, не инструкция по переносу всей Material You-системы на другой компьютер.
+Здесь используются `configuration.nix` и `hardware-configuration.nix`. Файла `flake.nix` в этом снимке нет.
 
 ## Что здесь
 
@@ -28,3 +38,9 @@
 [Wallpaper-MY](https://github.com/Kostr2007/Wallpaper-MY) · генератор обоев  
 [Wallpaper-Parallax-i3](https://github.com/Kostr2007/Wallpaper-Parallax-i3) · движение обоев  
 [Grub-MY](https://github.com/Kostr2007/Grub-MY) · экран загрузки
+
+<p align="center">
+  <a href="https://github.com/Kostr2007#проекты">Все проекты</a> · <a href="https://github.com/Kostr2007/Forma-M3">Forma M3</a>
+</p>
+
+<sub><a href="https://github.com/NixOS/branding">NixOS Logo</a> © Simon Frankau, Tim Cuthbertson &amp; Daniel Baker · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Адаптированы цвет, масштаб и движение.</sub>
